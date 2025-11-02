@@ -1,0 +1,37 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #ffe0e0;
+  color: #222;
+  text-align: center;
+  padding: 20px;
+}
+
+button {
+  background-color: #ff7676;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+
+@media (min-width: 768px) {
+  body {
+    background-color: #fff3cd;
+  }
+
+  button {
+    background-color: #ffb84d;
+  }
+}
+
+@media (min-width: 992px) {
+  body {
+    background-color: #87cdc4;
+  }
+
+  button {
+    background-color: #a87faa;
+  }
+}
